@@ -22,6 +22,12 @@ make        # builds kernel.img (boot sector + kernel)
 make run    # boots it in QEMU
 ```
 
+No cross compiler? A prebuilt `kernel.img` is included. Boot it directly:
+
+```
+qemu-system-x86_64 -drive file=kernel.img,format=raw,if=floppy -m 256M
+```
+
 ## Layout
 | Path | What |
 |---|---|

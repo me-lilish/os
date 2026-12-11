@@ -1,0 +1,7 @@
+# build outputs (recreated by make)
+*.o
+bin/
+iso/
+os.iso
+*.dis
+*.elf
